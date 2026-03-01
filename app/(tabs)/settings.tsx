@@ -1,11 +1,10 @@
 import React from 'react';
 import {View, Text} from "react-native";
+import TopBar from "@/components/TopBar";
 
 const Settings = () => {
     return (
-        <View>
-            <Text>Settings</Text>
-        </View>
+        <TopBar/>
     );
 };
 

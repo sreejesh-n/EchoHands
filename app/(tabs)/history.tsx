@@ -1,11 +1,10 @@
 import React from 'react';
 import {Text, View} from "react-native";
+import TopBar from "@/components/TopBar";
 
 const History = () => {
     return (
-        <View>
-            <Text>History</Text>
-        </View>
+        <TopBar/>
     );
 };
 
