@@ -37,12 +37,12 @@ export default function Index() {
     return (
         <>
             <TopBar/>
-            <View className="flex-row m-4 justify-between">
+            <View className="flex-row mx-4 my-[10px] justify-between">
                 <LinearGradient
                     colors={gradientColors}
                     start={{ x: 0, y: 0 }}
                     end={{ x: 1, y: 0 }}
-                    className="h-[80] p-4 rounded-3xl overflow-hidden"
+                    className="h-[76px] p-4 rounded-3xl overflow-hidden"
                 >
                     <Text className={`text-sm font-medium justify-start ${
                         mode === "signToText"
@@ -68,7 +68,7 @@ export default function Index() {
                             </Text>
                         </View>
                         <View
-                            className={`bottom-6 ml-2 rounded-2xl h-16 w-16 justify-center items-center ${
+                            className={`bottom-[22px] ml-2 rounded-2xl h-16 w-16 justify-center items-center ${
                                 mode === "signToText"
                                     ? "bg-[#0E8F74]"
                                     : "bg-[#C918A0]"
@@ -88,7 +88,7 @@ export default function Index() {
                     colors={['#715DFF', '#A24BFF']}
                     start={{ x: 0, y: 0.2 }}
                     end={{ x: 1, y: 0.8 }}
-                    className="h-[80] p-4 rounded-3xl overflow-hidden items-center justify-center"
+                    className="h-[76px] p-4 rounded-3xl overflow-hidden items-center justify-center"
                 >
                     <TouchableOpacity className="justify-center items-center">
                         <Feather name="globe" size={30} color="white" />
